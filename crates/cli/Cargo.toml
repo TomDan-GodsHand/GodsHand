@@ -1,0 +1,11 @@
+[package]
+name = "godshand-cli"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "godshand"
+path = "src/main.rs"
+
+[dependencies]
+godshand-ecs = { path = "../ecs" }

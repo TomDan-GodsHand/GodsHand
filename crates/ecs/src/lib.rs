@@ -1,0 +1,1 @@
+//! GodsHand ECS core crate.
