@@ -3,8 +3,15 @@ resolver = "3"
 members = [
     "crates/ecs",
     "crates/cli",
+    "crates/gui",
 ]
 
 [workspace.package]
 version = "0.1.0"
 edition = "2024"
+
+[workspace.dependencies]
+bitvec = "1"
+ecs = { package = "godshand-ecs", path = "crates/ecs" }
+cli = { package = "godshand-cli", path = "crates/cli" }
+gui = {package = "godshand-gui",path = "crates/gui"}

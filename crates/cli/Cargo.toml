@@ -8,4 +8,5 @@ name = "godshand"
 path = "src/main.rs"
 
 [dependencies]
-godshand-ecs = { path = "../ecs" }
+ecs.workspace = true
+bitvec.workspace = true
